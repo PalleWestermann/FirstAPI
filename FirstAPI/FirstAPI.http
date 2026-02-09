@@ -1,0 +1,35 @@
+@rootURL = http://localhost:5037
+
+GET {{rootURL}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{rootURL}}/api/books/
+Accept: application/json
+
+###
+GET {{rootURL}}/api/books/3
+Accept: application/json
+
+###
+POST {{rootURL}}/api/books
+Content-Type: application/json
+{
+  "id": 4,
+  "title": "The Not So Great Gatsby",
+  "author": "F. Scott Fitzgerald",
+  "publishedYear": 1925
+}
+
+###
+PUT {{rootURL}}/api/books/3
+Content-Type: application/json
+{
+  "title": "Fucker Gatsby",
+  "author": "F. Scott Fitzgerald",
+  "publishedYear": 1925
+}
+
+###
+DELETE {{rootURL}}/api/books/4
+Accept: application/json
