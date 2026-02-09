@@ -15,7 +15,6 @@ Accept: application/json
 POST {{rootURL}}/api/books
 Content-Type: application/json
 {
-  "id": 4,
   "title": "The Not So Great Gatsby",
   "author": "F. Scott Fitzgerald",
   "publishedYear": 1925
